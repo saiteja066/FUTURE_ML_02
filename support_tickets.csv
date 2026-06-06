@@ -1,0 +1,1001 @@
+ticket,category,priority
+Username not recognized,Account,Low
+Cannot update profile information,Account,Low
+Duplicate transaction detected,Billing,Medium
+Invoice amount is incorrect,Billing,Medium
+Delivery confirmation incorrect,Delivery,Medium
+Software update failed,Technical,High
+Website loading very slowly,Technical,Medium
+OTP not received for verification,Account,Medium
+Package delivered to wrong address,Delivery,Medium
+Unable to download invoice,Billing,Medium
+Package arrived damaged,Delivery,Low
+Payment failed but amount debited,Billing,Medium
+Unexpected fee added to account,Billing,Medium
+OTP not received for verification,Account,Medium
+Website loading very slowly,Technical,Medium
+Courier unreachable,Delivery,Low
+Invoice amount is incorrect,Billing,Medium
+Order marked delivered but not received,Delivery,Low
+Account verification failed,Account,Low
+Order marked delivered but not received,Delivery,Low
+Password reset link not working,Account,Medium
+Search functionality broken,Technical,Medium
+Delivery confirmation incorrect,Delivery,Medium
+Package arrived damaged,Delivery,Low
+App not opening on startup,Technical,High
+Courier unreachable,Delivery,Medium
+Account verification failed,Account,Medium
+Website loading very slowly,Technical,High
+Application crashes frequently,Technical,Medium
+Order not delivered yet,Delivery,Low
+Server error while accessing dashboard,Technical,Medium
+Tracking information unavailable,Delivery,Low
+Account verification failed,Account,Medium
+Order marked delivered but not received,Delivery,Medium
+Database connection error,Technical,High
+Database connection error,Technical,Medium
+Shipment stuck in transit,Delivery,Medium
+Refund not received for canceled order,Billing,Medium
+Username not recognized,Account,Medium
+Wrong item delivered,Delivery,Medium
+Refund not received for canceled order,Billing,Medium
+Refund taking too long to process,Billing,High
+Refund taking too long to process,Billing,Medium
+Search functionality broken,Technical,High
+Order marked delivered but not received,Delivery,Low
+OTP not received for verification,Account,Medium
+Payment deducted twice from my account,Billing,High
+Unable to login to my account,Account,Medium
+Wrong item delivered,Delivery,Low
+Unable to login to my account,Account,Medium
+Application crashes frequently,Technical,High
+Order not delivered yet,Delivery,Low
+Account verification failed,Account,Low
+Feature not working properly,Technical,Medium
+Order marked delivered but not received,Delivery,Medium
+Feature not working properly,Technical,Medium
+Account locked after login attempts,Account,Medium
+Database connection error,Technical,High
+Account access denied,Account,Low
+Refund taking too long to process,Billing,Medium
+Unexpected fee added to account,Billing,Medium
+Website loading very slowly,Technical,High
+Search functionality broken,Technical,High
+Forgot my password,Account,Medium
+Incorrect charge on monthly bill,Billing,Medium
+Invoice amount is incorrect,Billing,High
+Database connection error,Technical,Medium
+App not opening on startup,Technical,Medium
+Application crashes frequently,Technical,Medium
+Delivery delayed beyond expected date,Delivery,Medium
+Tracking information unavailable,Delivery,Low
+Unable to login to my account,Account,Medium
+Database connection error,Technical,High
+Email update issue,Account,Medium
+Refund not received for canceled order,Billing,Medium
+Email update issue,Account,Medium
+Unable to download invoice,Billing,High
+Shipment stuck in transit,Delivery,Low
+Forgot my password,Account,Medium
+Wrong item delivered,Delivery,Medium
+Shipment stuck in transit,Delivery,Medium
+Database connection error,Technical,Medium
+Courier unreachable,Delivery,Low
+Order not delivered yet,Delivery,Medium
+Feature not working properly,Technical,High
+Refund taking too long to process,Billing,Medium
+App not opening on startup,Technical,Medium
+Unable to upload files,Technical,Medium
+Account access denied,Account,Low
+Order not delivered yet,Delivery,Low
+Software update failed,Technical,Medium
+Package delivered to wrong address,Delivery,Medium
+Database connection error,Technical,High
+Application crashes frequently,Technical,High
+Courier unreachable,Delivery,Low
+Unexpected fee added to account,Billing,High
+Incorrect charge on monthly bill,Billing,High
+Refund taking too long to process,Billing,High
+Shipment stuck in transit,Delivery,Medium
+System freezing repeatedly,Technical,High
+Refund taking too long to process,Billing,Medium
+Order marked delivered but not received,Delivery,Low
+Payment deducted twice from my account,Billing,Medium
+Duplicate transaction detected,Billing,High
+Shipment stuck in transit,Delivery,Low
+Incorrect charge on monthly bill,Billing,High
+Application crashes frequently,Technical,Medium
+Order marked delivered but not received,Delivery,Medium
+Payment deducted twice from my account,Billing,Medium
+Password reset link not working,Account,Medium
+Unexpected fee added to account,Billing,High
+Delivery confirmation incorrect,Delivery,Medium
+OTP not received for verification,Account,Medium
+Incorrect charge on monthly bill,Billing,High
+Search functionality broken,Technical,High
+Invoice amount is incorrect,Billing,Medium
+Payment deducted twice from my account,Billing,Medium
+Database connection error,Technical,Medium
+System freezing repeatedly,Technical,Medium
+Software update failed,Technical,High
+Subscription charged after cancellation,Billing,Medium
+Username not recognized,Account,Medium
+Account locked after login attempts,Account,Medium
+Invoice amount is incorrect,Billing,Medium
+Cannot update profile information,Account,Low
+Order marked delivered but not received,Delivery,Medium
+Delivery delayed beyond expected date,Delivery,Low
+Forgot my password,Account,Low
+Shipment stuck in transit,Delivery,Medium
+Incorrect charge on monthly bill,Billing,Medium
+Delivery delayed beyond expected date,Delivery,Low
+Email update issue,Account,Medium
+Account locked after login attempts,Account,Medium
+Delivery delayed beyond expected date,Delivery,Low
+Password reset link not working,Account,Low
+Order marked delivered but not received,Delivery,Low
+Refund taking too long to process,Billing,Medium
+Tracking information unavailable,Delivery,Medium
+Unable to login to my account,Account,Low
+Duplicate transaction detected,Billing,High
+Duplicate transaction detected,Billing,High
+Courier unreachable,Delivery,Low
+Email update issue,Account,Low
+Forgot my password,Account,Medium
+Email update issue,Account,Medium
+Application crashes frequently,Technical,Medium
+App not opening on startup,Technical,High
+Payment failed but amount debited,Billing,Medium
+Unable to upload files,Technical,High
+Username not recognized,Account,Low
+Tracking information unavailable,Delivery,Medium
+Application crashes frequently,Technical,Medium
+Email update issue,Account,Low
+Account access denied,Account,Low
+Cannot update profile information,Account,Medium
+Website loading very slowly,Technical,High
+Unable to login to my account,Account,Medium
+Account access denied,Account,Low
+Payment failed but amount debited,Billing,Medium
+Unable to download invoice,Billing,Medium
+Package arrived damaged,Delivery,Medium
+Wrong item delivered,Delivery,Low
+Password reset link not working,Account,Low
+Database connection error,Technical,High
+Account verification failed,Account,Medium
+Payment deducted twice from my account,Billing,High
+Search functionality broken,Technical,High
+Forgot my password,Account,Medium
+Server error while accessing dashboard,Technical,High
+Database connection error,Technical,Medium
+OTP not received for verification,Account,Low
+Package arrived damaged,Delivery,Low
+Feature not working properly,Technical,Medium
+Username not recognized,Account,Medium
+Feature not working properly,Technical,Medium
+Package delivered to wrong address,Delivery,Low
+Application crashes frequently,Technical,Medium
+Order not delivered yet,Delivery,Low
+Server error while accessing dashboard,Technical,High
+Password reset link not working,Account,Medium
+Unable to upload files,Technical,Medium
+Application crashes frequently,Technical,Medium
+Account locked after login attempts,Account,Medium
+Feature not working properly,Technical,Medium
+Account access denied,Account,Low
+Account locked after login attempts,Account,Medium
+Order marked delivered but not received,Delivery,Medium
+Forgot my password,Account,Medium
+Website loading very slowly,Technical,Medium
+Account locked after login attempts,Account,Low
+Unable to download invoice,Billing,High
+Unable to login to my account,Account,Low
+Duplicate transaction detected,Billing,Medium
+Order marked delivered but not received,Delivery,Medium
+Account access denied,Account,Low
+Invoice amount is incorrect,Billing,Medium
+Refund taking too long to process,Billing,Medium
+Unexpected fee added to account,Billing,Medium
+Account locked after login attempts,Account,Medium
+Application crashes frequently,Technical,Medium
+Email update issue,Account,Medium
+Order not delivered yet,Delivery,Low
+Courier unreachable,Delivery,Medium
+Account verification failed,Account,Low
+Invoice amount is incorrect,Billing,Medium
+Refund taking too long to process,Billing,Medium
+Account locked after login attempts,Account,Medium
+Feature not working properly,Technical,Medium
+Delivery delayed beyond expected date,Delivery,Medium
+Refund not received for canceled order,Billing,High
+Forgot my password,Account,Medium
+Account access denied,Account,Low
+Unable to login to my account,Account,Medium
+Wrong item delivered,Delivery,Low
+Courier unreachable,Delivery,Medium
+Delivery confirmation incorrect,Delivery,Medium
+Refund taking too long to process,Billing,High
+OTP not received for verification,Account,Low
+Delivery confirmation incorrect,Delivery,Medium
+Invoice amount is incorrect,Billing,High
+Account verification failed,Account,Medium
+Unable to upload files,Technical,Medium
+Wrong item delivered,Delivery,Low
+Password reset link not working,Account,Low
+Invoice amount is incorrect,Billing,High
+Unable to upload files,Technical,High
+Incorrect charge on monthly bill,Billing,High
+Database connection error,Technical,High
+Refund taking too long to process,Billing,High
+Refund taking too long to process,Billing,Medium
+Invoice amount is incorrect,Billing,Medium
+Database connection error,Technical,High
+Unable to login to my account,Account,Medium
+Tracking information unavailable,Delivery,Medium
+Username not recognized,Account,Low
+Delivery delayed beyond expected date,Delivery,Medium
+Courier unreachable,Delivery,Medium
+Package arrived damaged,Delivery,Low
+Incorrect charge on monthly bill,Billing,Medium
+Account verification failed,Account,Low
+Delivery delayed beyond expected date,Delivery,Medium
+Refund not received for canceled order,Billing,High
+Search functionality broken,Technical,High
+Tracking information unavailable,Delivery,Medium
+System freezing repeatedly,Technical,High
+Username not recognized,Account,Low
+Feature not working properly,Technical,Medium
+OTP not received for verification,Account,Medium
+Unable to download invoice,Billing,High
+System freezing repeatedly,Technical,High
+Unable to upload files,Technical,High
+Wrong item delivered,Delivery,Low
+Password reset link not working,Account,Low
+Website loading very slowly,Technical,Medium
+Unable to upload files,Technical,High
+Order not delivered yet,Delivery,Medium
+Order not delivered yet,Delivery,Medium
+Unexpected fee added to account,Billing,Medium
+Server error while accessing dashboard,Technical,High
+Unable to login to my account,Account,Medium
+Tracking information unavailable,Delivery,Low
+Cannot update profile information,Account,Medium
+Account verification failed,Account,Low
+Server error while accessing dashboard,Technical,High
+Username not recognized,Account,Medium
+Invoice amount is incorrect,Billing,Medium
+Application crashes frequently,Technical,Medium
+Unexpected fee added to account,Billing,Medium
+Delivery delayed beyond expected date,Delivery,Low
+Username not recognized,Account,Low
+Unable to upload files,Technical,Medium
+Feature not working properly,Technical,High
+Refund taking too long to process,Billing,Medium
+System freezing repeatedly,Technical,High
+Wrong item delivered,Delivery,Low
+Password reset link not working,Account,Low
+Subscription charged after cancellation,Billing,Medium
+Package arrived damaged,Delivery,Medium
+Cannot update profile information,Account,Medium
+Package delivered to wrong address,Delivery,Medium
+Shipment stuck in transit,Delivery,Low
+Forgot my password,Account,Medium
+Courier unreachable,Delivery,Medium
+Website loading very slowly,Technical,Medium
+Order not delivered yet,Delivery,Low
+Account verification failed,Account,Low
+Delivery confirmation incorrect,Delivery,Low
+Account access denied,Account,Medium
+Package arrived damaged,Delivery,Medium
+System freezing repeatedly,Technical,Medium
+Server error while accessing dashboard,Technical,Medium
+Refund taking too long to process,Billing,Medium
+Account verification failed,Account,Medium
+Incorrect charge on monthly bill,Billing,High
+Website loading very slowly,Technical,High
+Payment failed but amount debited,Billing,High
+Wrong item delivered,Delivery,Low
+Unexpected fee added to account,Billing,High
+Order not delivered yet,Delivery,Medium
+Package delivered to wrong address,Delivery,Medium
+Account locked after login attempts,Account,Medium
+Payment deducted twice from my account,Billing,Medium
+Database connection error,Technical,Medium
+Unable to upload files,Technical,Medium
+Application crashes frequently,Technical,High
+Username not recognized,Account,Low
+Search functionality broken,Technical,Medium
+Subscription charged after cancellation,Billing,Medium
+Feature not working properly,Technical,Medium
+Delivery delayed beyond expected date,Delivery,Low
+App not opening on startup,Technical,Medium
+Website loading very slowly,Technical,High
+Unable to login to my account,Account,Medium
+Delivery delayed beyond expected date,Delivery,Medium
+Payment failed but amount debited,Billing,Medium
+Password reset link not working,Account,Low
+Unable to download invoice,Billing,High
+Duplicate transaction detected,Billing,High
+Unexpected fee added to account,Billing,High
+Payment deducted twice from my account,Billing,Medium
+Package arrived damaged,Delivery,Low
+Unable to download invoice,Billing,High
+App not opening on startup,Technical,High
+Refund taking too long to process,Billing,Medium
+OTP not received for verification,Account,Low
+Unable to upload files,Technical,Medium
+Unable to upload files,Technical,High
+Account verification failed,Account,Medium
+Tracking information unavailable,Delivery,Low
+Username not recognized,Account,Low
+Wrong item delivered,Delivery,Low
+Order marked delivered but not received,Delivery,Medium
+Search functionality broken,Technical,Medium
+Account access denied,Account,Low
+Unexpected fee added to account,Billing,Medium
+Unable to download invoice,Billing,High
+System freezing repeatedly,Technical,High
+Shipment stuck in transit,Delivery,Medium
+Payment deducted twice from my account,Billing,High
+Payment deducted twice from my account,Billing,Medium
+Password reset link not working,Account,Medium
+Subscription charged after cancellation,Billing,High
+Refund taking too long to process,Billing,Medium
+Account verification failed,Account,Low
+App not opening on startup,Technical,High
+Payment failed but amount debited,Billing,High
+Duplicate transaction detected,Billing,High
+Wrong item delivered,Delivery,Medium
+App not opening on startup,Technical,High
+Order not delivered yet,Delivery,Medium
+Email update issue,Account,Medium
+Database connection error,Technical,High
+Delivery confirmation incorrect,Delivery,Medium
+Password reset link not working,Account,Low
+Package delivered to wrong address,Delivery,Low
+Shipment stuck in transit,Delivery,Low
+Refund not received for canceled order,Billing,High
+Payment deducted twice from my account,Billing,High
+Unable to upload files,Technical,High
+Unexpected fee added to account,Billing,High
+Delivery delayed beyond expected date,Delivery,Low
+Refund taking too long to process,Billing,Medium
+Order marked delivered but not received,Delivery,Medium
+Application crashes frequently,Technical,Medium
+Invoice amount is incorrect,Billing,High
+Unable to download invoice,Billing,High
+Password reset link not working,Account,Low
+Cannot update profile information,Account,Medium
+Refund not received for canceled order,Billing,High
+Subscription charged after cancellation,Billing,High
+Account verification failed,Account,Medium
+Unable to login to my account,Account,Medium
+Incorrect charge on monthly bill,Billing,Medium
+Cannot update profile information,Account,Low
+Server error while accessing dashboard,Technical,Medium
+Username not recognized,Account,Low
+Software update failed,Technical,Medium
+Email update issue,Account,Medium
+Application crashes frequently,Technical,Medium
+Password reset link not working,Account,Medium
+Application crashes frequently,Technical,High
+Cannot update profile information,Account,Low
+Refund taking too long to process,Billing,High
+Feature not working properly,Technical,Medium
+Payment deducted twice from my account,Billing,High
+Order not delivered yet,Delivery,Medium
+Unable to download invoice,Billing,Medium
+Invoice amount is incorrect,Billing,High
+Unable to upload files,Technical,High
+Server error while accessing dashboard,Technical,Medium
+Account verification failed,Account,Medium
+Unable to login to my account,Account,Medium
+Duplicate transaction detected,Billing,High
+Incorrect charge on monthly bill,Billing,Medium
+Refund not received for canceled order,Billing,Medium
+Unable to download invoice,Billing,Medium
+OTP not received for verification,Account,Medium
+Software update failed,Technical,Medium
+Password reset link not working,Account,Low
+Account access denied,Account,Medium
+Duplicate transaction detected,Billing,High
+Order not delivered yet,Delivery,Low
+Delivery confirmation incorrect,Delivery,Medium
+Order not delivered yet,Delivery,Medium
+Search functionality broken,Technical,Medium
+Unable to upload files,Technical,Medium
+Search functionality broken,Technical,Medium
+Feature not working properly,Technical,Medium
+Tracking information unavailable,Delivery,Low
+Order marked delivered but not received,Delivery,Medium
+Invoice amount is incorrect,Billing,Medium
+Payment failed but amount debited,Billing,Medium
+Account verification failed,Account,Medium
+Subscription charged after cancellation,Billing,High
+Email update issue,Account,Low
+App not opening on startup,Technical,High
+Unable to upload files,Technical,Medium
+Refund taking too long to process,Billing,High
+App not opening on startup,Technical,Medium
+Wrong item delivered,Delivery,Low
+Database connection error,Technical,High
+Order marked delivered but not received,Delivery,Medium
+Order marked delivered but not received,Delivery,Low
+Invoice amount is incorrect,Billing,High
+Email update issue,Account,Medium
+Shipment stuck in transit,Delivery,Low
+Shipment stuck in transit,Delivery,Low
+Account verification failed,Account,Medium
+Server error while accessing dashboard,Technical,Medium
+Duplicate transaction detected,Billing,High
+Email update issue,Account,Low
+Unexpected fee added to account,Billing,Medium
+Search functionality broken,Technical,High
+Duplicate transaction detected,Billing,High
+Website loading very slowly,Technical,Medium
+Incorrect charge on monthly bill,Billing,High
+System freezing repeatedly,Technical,Medium
+Payment failed but amount debited,Billing,High
+Account locked after login attempts,Account,Medium
+Order not delivered yet,Delivery,Medium
+Courier unreachable,Delivery,Low
+Invoice amount is incorrect,Billing,High
+System freezing repeatedly,Technical,High
+Cannot update profile information,Account,Medium
+Unable to login to my account,Account,Low
+Search functionality broken,Technical,Medium
+Account access denied,Account,Medium
+Payment deducted twice from my account,Billing,Medium
+Email update issue,Account,Medium
+Username not recognized,Account,Medium
+Account verification failed,Account,Low
+Username not recognized,Account,Medium
+Forgot my password,Account,Low
+Delivery delayed beyond expected date,Delivery,Low
+Refund not received for canceled order,Billing,Medium
+Search functionality broken,Technical,High
+Email update issue,Account,Low
+Unable to login to my account,Account,Low
+Wrong item delivered,Delivery,Low
+Unexpected fee added to account,Billing,High
+Database connection error,Technical,Medium
+Cannot update profile information,Account,Low
+Feature not working properly,Technical,Medium
+Password reset link not working,Account,Medium
+Server error while accessing dashboard,Technical,High
+Refund taking too long to process,Billing,High
+Unable to upload files,Technical,Medium
+Username not recognized,Account,Medium
+Account access denied,Account,Medium
+Account locked after login attempts,Account,Medium
+Account locked after login attempts,Account,Low
+Refund taking too long to process,Billing,High
+Search functionality broken,Technical,Medium
+Forgot my password,Account,Low
+Refund taking too long to process,Billing,Medium
+Duplicate transaction detected,Billing,Medium
+OTP not received for verification,Account,Low
+Unable to login to my account,Account,Medium
+Unable to login to my account,Account,Low
+Username not recognized,Account,Medium
+Delivery delayed beyond expected date,Delivery,Low
+Database connection error,Technical,Medium
+Delivery delayed beyond expected date,Delivery,Low
+Duplicate transaction detected,Billing,High
+Account verification failed,Account,Medium
+Tracking information unavailable,Delivery,Medium
+Unable to upload files,Technical,Medium
+Password reset link not working,Account,Medium
+Package arrived damaged,Delivery,Medium
+Unable to login to my account,Account,Medium
+Payment deducted twice from my account,Billing,Medium
+Account locked after login attempts,Account,Low
+Subscription charged after cancellation,Billing,Medium
+Invoice amount is incorrect,Billing,High
+Software update failed,Technical,High
+Server error while accessing dashboard,Technical,High
+Refund taking too long to process,Billing,Medium
+Duplicate transaction detected,Billing,Medium
+System freezing repeatedly,Technical,High
+Feature not working properly,Technical,Medium
+Unable to download invoice,Billing,Medium
+Cannot update profile information,Account,Medium
+Tracking information unavailable,Delivery,Low
+Shipment stuck in transit,Delivery,Low
+Account access denied,Account,Low
+Duplicate transaction detected,Billing,High
+Payment deducted twice from my account,Billing,Medium
+Package arrived damaged,Delivery,Medium
+Refund not received for canceled order,Billing,Medium
+Order not delivered yet,Delivery,Low
+Username not recognized,Account,Medium
+Feature not working properly,Technical,High
+Wrong item delivered,Delivery,Low
+Delivery confirmation incorrect,Delivery,Low
+Refund taking too long to process,Billing,Medium
+System freezing repeatedly,Technical,Medium
+Search functionality broken,Technical,High
+Delivery delayed beyond expected date,Delivery,Low
+Courier unreachable,Delivery,Low
+Search functionality broken,Technical,High
+Duplicate transaction detected,Billing,High
+App not opening on startup,Technical,High
+OTP not received for verification,Account,Medium
+Payment failed but amount debited,Billing,High
+Package delivered to wrong address,Delivery,Medium
+Shipment stuck in transit,Delivery,Medium
+Forgot my password,Account,Low
+Courier unreachable,Delivery,Medium
+Database connection error,Technical,High
+Password reset link not working,Account,Low
+Feature not working properly,Technical,High
+Unexpected fee added to account,Billing,Medium
+Database connection error,Technical,High
+Subscription charged after cancellation,Billing,Medium
+Invoice amount is incorrect,Billing,High
+System freezing repeatedly,Technical,Medium
+OTP not received for verification,Account,Low
+Package arrived damaged,Delivery,Medium
+Server error while accessing dashboard,Technical,High
+Unable to upload files,Technical,Medium
+Invoice amount is incorrect,Billing,High
+Shipment stuck in transit,Delivery,Low
+Unexpected fee added to account,Billing,Medium
+Package delivered to wrong address,Delivery,Medium
+Forgot my password,Account,Low
+Delivery delayed beyond expected date,Delivery,Medium
+Payment failed but amount debited,Billing,Medium
+OTP not received for verification,Account,Medium
+Order not delivered yet,Delivery,Medium
+Application crashes frequently,Technical,Medium
+Payment failed but amount debited,Billing,Medium
+Account access denied,Account,Medium
+Username not recognized,Account,Low
+Account access denied,Account,Low
+Wrong item delivered,Delivery,Medium
+Payment deducted twice from my account,Billing,High
+Account locked after login attempts,Account,Low
+Invoice amount is incorrect,Billing,High
+Database connection error,Technical,High
+Email update issue,Account,Medium
+Package delivered to wrong address,Delivery,Low
+Order not delivered yet,Delivery,Medium
+Application crashes frequently,Technical,Medium
+Incorrect charge on monthly bill,Billing,Medium
+Package delivered to wrong address,Delivery,Medium
+Package arrived damaged,Delivery,Low
+Courier unreachable,Delivery,Medium
+Refund taking too long to process,Billing,Medium
+Account access denied,Account,Low
+Database connection error,Technical,High
+OTP not received for verification,Account,Medium
+Invoice amount is incorrect,Billing,Medium
+Application crashes frequently,Technical,Medium
+App not opening on startup,Technical,High
+Account locked after login attempts,Account,Low
+Delivery confirmation incorrect,Delivery,Low
+Database connection error,Technical,Medium
+Website loading very slowly,Technical,High
+Delivery delayed beyond expected date,Delivery,Low
+Username not recognized,Account,Low
+Payment deducted twice from my account,Billing,Medium
+Shipment stuck in transit,Delivery,Low
+Account access denied,Account,Low
+Search functionality broken,Technical,Medium
+Duplicate transaction detected,Billing,Medium
+Courier unreachable,Delivery,Medium
+Cannot update profile information,Account,Low
+Duplicate transaction detected,Billing,Medium
+Search functionality broken,Technical,High
+Courier unreachable,Delivery,Low
+Unable to login to my account,Account,Medium
+Invoice amount is incorrect,Billing,High
+Package delivered to wrong address,Delivery,Medium
+Application crashes frequently,Technical,Medium
+Feature not working properly,Technical,High
+System freezing repeatedly,Technical,Medium
+Courier unreachable,Delivery,Medium
+Search functionality broken,Technical,Medium
+OTP not received for verification,Account,Medium
+Order not delivered yet,Delivery,Medium
+Forgot my password,Account,Medium
+Wrong item delivered,Delivery,Medium
+System freezing repeatedly,Technical,High
+Tracking information unavailable,Delivery,Medium
+OTP not received for verification,Account,Low
+Refund not received for canceled order,Billing,High
+Search functionality broken,Technical,Medium
+Package arrived damaged,Delivery,Medium
+Incorrect charge on monthly bill,Billing,Medium
+Software update failed,Technical,High
+Incorrect charge on monthly bill,Billing,High
+Account verification failed,Account,Low
+Order not delivered yet,Delivery,Low
+Payment deducted twice from my account,Billing,High
+Tracking information unavailable,Delivery,Low
+OTP not received for verification,Account,Low
+Package arrived damaged,Delivery,Medium
+OTP not received for verification,Account,Low
+Unexpected fee added to account,Billing,Medium
+OTP not received for verification,Account,Medium
+Account access denied,Account,Medium
+Account access denied,Account,Medium
+Package arrived damaged,Delivery,Low
+Tracking information unavailable,Delivery,Medium
+Payment deducted twice from my account,Billing,High
+Tracking information unavailable,Delivery,Low
+Refund not received for canceled order,Billing,High
+Tracking information unavailable,Delivery,Low
+Unexpected fee added to account,Billing,Medium
+Tracking information unavailable,Delivery,Low
+Duplicate transaction detected,Billing,Medium
+Unable to download invoice,Billing,High
+Delivery delayed beyond expected date,Delivery,Medium
+Unable to upload files,Technical,High
+Password reset link not working,Account,Low
+Account access denied,Account,Medium
+Feature not working properly,Technical,High
+Database connection error,Technical,Medium
+OTP not received for verification,Account,Low
+Delivery confirmation incorrect,Delivery,Low
+Refund taking too long to process,Billing,Medium
+OTP not received for verification,Account,Medium
+Username not recognized,Account,Medium
+Account verification failed,Account,Medium
+Feature not working properly,Technical,Medium
+Unable to login to my account,Account,Medium
+Wrong item delivered,Delivery,Low
+Website loading very slowly,Technical,Medium
+Refund not received for canceled order,Billing,High
+Username not recognized,Account,Low
+Feature not working properly,Technical,Medium
+Search functionality broken,Technical,Medium
+Unexpected fee added to account,Billing,High
+Order marked delivered but not received,Delivery,Low
+Email update issue,Account,Medium
+App not opening on startup,Technical,Medium
+Delivery delayed beyond expected date,Delivery,Low
+Subscription charged after cancellation,Billing,High
+Server error while accessing dashboard,Technical,High
+Payment failed but amount debited,Billing,Medium
+Incorrect charge on monthly bill,Billing,High
+Password reset link not working,Account,Low
+Account locked after login attempts,Account,Low
+Delivery confirmation incorrect,Delivery,Medium
+Tracking information unavailable,Delivery,Medium
+Search functionality broken,Technical,High
+Incorrect charge on monthly bill,Billing,Medium
+Delivery confirmation incorrect,Delivery,Low
+OTP not received for verification,Account,Low
+Courier unreachable,Delivery,Low
+Feature not working properly,Technical,Medium
+Search functionality broken,Technical,High
+Subscription charged after cancellation,Billing,Medium
+Payment failed but amount debited,Billing,Medium
+Delivery confirmation incorrect,Delivery,Low
+Forgot my password,Account,Medium
+Shipment stuck in transit,Delivery,Medium
+Delivery confirmation incorrect,Delivery,Low
+Forgot my password,Account,Medium
+Package delivered to wrong address,Delivery,Medium
+Software update failed,Technical,High
+Shipment stuck in transit,Delivery,Low
+Unable to upload files,Technical,High
+Payment deducted twice from my account,Billing,Medium
+Courier unreachable,Delivery,Medium
+Invoice amount is incorrect,Billing,High
+Unexpected fee added to account,Billing,High
+Wrong item delivered,Delivery,Low
+Username not recognized,Account,Medium
+Package arrived damaged,Delivery,Low
+Database connection error,Technical,Medium
+Tracking information unavailable,Delivery,Low
+Delivery delayed beyond expected date,Delivery,Low
+Invoice amount is incorrect,Billing,High
+Wrong item delivered,Delivery,Low
+Website loading very slowly,Technical,Medium
+Unable to upload files,Technical,Medium
+Cannot update profile information,Account,Low
+Search functionality broken,Technical,Medium
+System freezing repeatedly,Technical,Medium
+Refund not received for canceled order,Billing,Medium
+Subscription charged after cancellation,Billing,High
+Password reset link not working,Account,Medium
+Database connection error,Technical,Medium
+Server error while accessing dashboard,Technical,Medium
+Payment deducted twice from my account,Billing,Medium
+Order not delivered yet,Delivery,Low
+Application crashes frequently,Technical,Medium
+Payment deducted twice from my account,Billing,Medium
+Tracking information unavailable,Delivery,Low
+Delivery confirmation incorrect,Delivery,Low
+Delivery delayed beyond expected date,Delivery,Low
+Unable to download invoice,Billing,High
+Delivery delayed beyond expected date,Delivery,Medium
+Unable to login to my account,Account,Low
+Website loading very slowly,Technical,Medium
+Package delivered to wrong address,Delivery,Medium
+Username not recognized,Account,Low
+Invoice amount is incorrect,Billing,High
+Shipment stuck in transit,Delivery,Medium
+Server error while accessing dashboard,Technical,High
+Email update issue,Account,Medium
+Cannot update profile information,Account,Low
+Tracking information unavailable,Delivery,Medium
+Email update issue,Account,Low
+Refund taking too long to process,Billing,High
+Server error while accessing dashboard,Technical,High
+Wrong item delivered,Delivery,Medium
+Website loading very slowly,Technical,High
+Search functionality broken,Technical,High
+Website loading very slowly,Technical,High
+Delivery confirmation incorrect,Delivery,Low
+Refund taking too long to process,Billing,Medium
+OTP not received for verification,Account,Low
+App not opening on startup,Technical,Medium
+Order marked delivered but not received,Delivery,Medium
+Courier unreachable,Delivery,Low
+Username not recognized,Account,Low
+Account access denied,Account,Medium
+System freezing repeatedly,Technical,High
+Invoice amount is incorrect,Billing,High
+App not opening on startup,Technical,Medium
+Delivery delayed beyond expected date,Delivery,Medium
+OTP not received for verification,Account,Medium
+Delivery confirmation incorrect,Delivery,Medium
+OTP not received for verification,Account,Medium
+Package arrived damaged,Delivery,Low
+Unexpected fee added to account,Billing,High
+Unable to upload files,Technical,High
+Package delivered to wrong address,Delivery,Medium
+Refund not received for canceled order,Billing,High
+Feature not working properly,Technical,Medium
+Payment deducted twice from my account,Billing,Medium
+System freezing repeatedly,Technical,High
+Subscription charged after cancellation,Billing,High
+Unable to login to my account,Account,Medium
+Shipment stuck in transit,Delivery,Low
+Package arrived damaged,Delivery,Medium
+Username not recognized,Account,Medium
+Refund taking too long to process,Billing,Medium
+Refund not received for canceled order,Billing,Medium
+Order not delivered yet,Delivery,Medium
+Refund taking too long to process,Billing,Medium
+Unable to login to my account,Account,Medium
+Courier unreachable,Delivery,Medium
+Delivery delayed beyond expected date,Delivery,Medium
+OTP not received for verification,Account,Medium
+Username not recognized,Account,Low
+Search functionality broken,Technical,Medium
+Cannot update profile information,Account,Medium
+Cannot update profile information,Account,Medium
+Refund not received for canceled order,Billing,High
+Account locked after login attempts,Account,Low
+Incorrect charge on monthly bill,Billing,High
+Application crashes frequently,Technical,High
+Feature not working properly,Technical,Medium
+Account locked after login attempts,Account,Medium
+Feature not working properly,Technical,Medium
+Application crashes frequently,Technical,High
+Invoice amount is incorrect,Billing,High
+Package arrived damaged,Delivery,Medium
+Unable to download invoice,Billing,High
+Unable to upload files,Technical,High
+Unable to download invoice,Billing,Medium
+Payment deducted twice from my account,Billing,High
+Duplicate transaction detected,Billing,Medium
+Account verification failed,Account,Low
+App not opening on startup,Technical,Medium
+Duplicate transaction detected,Billing,High
+Delivery delayed beyond expected date,Delivery,Medium
+Account verification failed,Account,Medium
+Package arrived damaged,Delivery,Low
+Delivery confirmation incorrect,Delivery,Low
+Unexpected fee added to account,Billing,Medium
+Email update issue,Account,Medium
+Wrong item delivered,Delivery,Low
+Tracking information unavailable,Delivery,Low
+Package arrived damaged,Delivery,Medium
+Account verification failed,Account,Low
+Feature not working properly,Technical,High
+Payment failed but amount debited,Billing,Medium
+Unable to login to my account,Account,Low
+Username not recognized,Account,Low
+Wrong item delivered,Delivery,Low
+Password reset link not working,Account,Medium
+Server error while accessing dashboard,Technical,Medium
+Software update failed,Technical,Medium
+Wrong item delivered,Delivery,Medium
+Incorrect charge on monthly bill,Billing,High
+Order marked delivered but not received,Delivery,Low
+Incorrect charge on monthly bill,Billing,High
+Database connection error,Technical,High
+Software update failed,Technical,High
+App not opening on startup,Technical,Medium
+Account verification failed,Account,Low
+Package arrived damaged,Delivery,Low
+Refund not received for canceled order,Billing,High
+Cannot update profile information,Account,Medium
+Package arrived damaged,Delivery,Low
+Courier unreachable,Delivery,Medium
+Refund taking too long to process,Billing,High
+System freezing repeatedly,Technical,High
+System freezing repeatedly,Technical,High
+App not opening on startup,Technical,Medium
+Subscription charged after cancellation,Billing,High
+Account access denied,Account,Low
+Refund not received for canceled order,Billing,High
+Search functionality broken,Technical,Medium
+Payment failed but amount debited,Billing,High
+Website loading very slowly,Technical,Medium
+Unable to login to my account,Account,Medium
+Website loading very slowly,Technical,Medium
+Incorrect charge on monthly bill,Billing,Medium
+Forgot my password,Account,Medium
+Incorrect charge on monthly bill,Billing,Medium
+Incorrect charge on monthly bill,Billing,High
+Software update failed,Technical,High
+Account access denied,Account,Low
+Subscription charged after cancellation,Billing,Medium
+System freezing repeatedly,Technical,Medium
+Application crashes frequently,Technical,Medium
+Account verification failed,Account,Medium
+Wrong item delivered,Delivery,Low
+Application crashes frequently,Technical,Medium
+Incorrect charge on monthly bill,Billing,High
+Order marked delivered but not received,Delivery,Low
+Account access denied,Account,Low
+Server error while accessing dashboard,Technical,Medium
+App not opening on startup,Technical,High
+Tracking information unavailable,Delivery,Low
+Invoice amount is incorrect,Billing,Medium
+Order not delivered yet,Delivery,Low
+Courier unreachable,Delivery,Medium
+Unable to download invoice,Billing,Medium
+App not opening on startup,Technical,Medium
+Delivery delayed beyond expected date,Delivery,Medium
+Payment deducted twice from my account,Billing,Medium
+Unable to upload files,Technical,High
+Password reset link not working,Account,Medium
+Payment deducted twice from my account,Billing,Medium
+App not opening on startup,Technical,High
+Payment deducted twice from my account,Billing,Medium
+Feature not working properly,Technical,High
+Database connection error,Technical,Medium
+Package arrived damaged,Delivery,Medium
+Invoice amount is incorrect,Billing,Medium
+Website loading very slowly,Technical,Medium
+Website loading very slowly,Technical,High
+Database connection error,Technical,High
+Tracking information unavailable,Delivery,Medium
+Delivery confirmation incorrect,Delivery,Medium
+Refund not received for canceled order,Billing,Medium
+Subscription charged after cancellation,Billing,Medium
+Unexpected fee added to account,Billing,High
+Application crashes frequently,Technical,Medium
+System freezing repeatedly,Technical,Medium
+Unable to download invoice,Billing,High
+Payment deducted twice from my account,Billing,Medium
+Software update failed,Technical,Medium
+Unexpected fee added to account,Billing,Medium
+Refund not received for canceled order,Billing,Medium
+Unexpected fee added to account,Billing,High
+Tracking information unavailable,Delivery,Medium
+Delivery delayed beyond expected date,Delivery,Medium
+Order marked delivered but not received,Delivery,Medium
+Payment failed but amount debited,Billing,Medium
+Wrong item delivered,Delivery,Low
+Payment failed but amount debited,Billing,Medium
+Feature not working properly,Technical,High
+Unable to login to my account,Account,Medium
+Refund taking too long to process,Billing,High
+Tracking information unavailable,Delivery,Medium
+Invoice amount is incorrect,Billing,Medium
+Order marked delivered but not received,Delivery,Low
+Password reset link not working,Account,Medium
+Tracking information unavailable,Delivery,Low
+System freezing repeatedly,Technical,High
+Password reset link not working,Account,Medium
+Package arrived damaged,Delivery,Low
+Invoice amount is incorrect,Billing,High
+Delivery delayed beyond expected date,Delivery,Low
+Server error while accessing dashboard,Technical,Medium
+Account access denied,Account,Low
+Account access denied,Account,Low
+Account verification failed,Account,Low
+Package delivered to wrong address,Delivery,Low
+Account access denied,Account,Low
+Username not recognized,Account,Low
+System freezing repeatedly,Technical,Medium
+Incorrect charge on monthly bill,Billing,High
+Account access denied,Account,Low
+Order marked delivered but not received,Delivery,Medium
+Account access denied,Account,Low
+Email update issue,Account,Low
+Cannot update profile information,Account,Low
+Forgot my password,Account,Low
+Cannot update profile information,Account,Medium
+Software update failed,Technical,Medium
+Unable to login to my account,Account,Low
+Payment deducted twice from my account,Billing,High
+Account verification failed,Account,Medium
+App not opening on startup,Technical,Medium
+Courier unreachable,Delivery,Medium
+Payment deducted twice from my account,Billing,High
+Delivery delayed beyond expected date,Delivery,Low
+Application crashes frequently,Technical,Medium
+Application crashes frequently,Technical,High
+Wrong item delivered,Delivery,Medium
+Shipment stuck in transit,Delivery,Medium
+Forgot my password,Account,Low
+Unable to download invoice,Billing,Medium
+Password reset link not working,Account,Medium
+Subscription charged after cancellation,Billing,Medium
+Forgot my password,Account,Medium
+Password reset link not working,Account,Medium
+Delivery confirmation incorrect,Delivery,Low
+Duplicate transaction detected,Billing,Medium
+Shipment stuck in transit,Delivery,Medium
+Unable to login to my account,Account,Medium
+Application crashes frequently,Technical,Medium
+Refund taking too long to process,Billing,High
+Payment failed but amount debited,Billing,Medium
+Application crashes frequently,Technical,Medium
+Unable to upload files,Technical,High
+Duplicate transaction detected,Billing,High
+Refund not received for canceled order,Billing,High
+Invoice amount is incorrect,Billing,High
+Courier unreachable,Delivery,Medium
+Tracking information unavailable,Delivery,Low
+Database connection error,Technical,Medium
+Package delivered to wrong address,Delivery,Medium
+Unable to upload files,Technical,High
+System freezing repeatedly,Technical,High
+OTP not received for verification,Account,Low
+App not opening on startup,Technical,High
+Wrong item delivered,Delivery,Low
+Delivery confirmation incorrect,Delivery,Medium
+Account verification failed,Account,Medium
+Application crashes frequently,Technical,Medium
+Software update failed,Technical,Medium
+Database connection error,Technical,High
+Refund taking too long to process,Billing,Medium
+Payment deducted twice from my account,Billing,Medium
+Shipment stuck in transit,Delivery,Medium
+Payment failed but amount debited,Billing,High
+Account access denied,Account,Medium
+Account locked after login attempts,Account,Low
+Package arrived damaged,Delivery,Medium
+Payment failed but amount debited,Billing,Medium
+Payment failed but amount debited,Billing,Medium
+Delivery delayed beyond expected date,Delivery,Low
+Tracking information unavailable,Delivery,Low
+Account locked after login attempts,Account,Medium
+Username not recognized,Account,Low
+Account access denied,Account,Low
+Package delivered to wrong address,Delivery,Low
+Tracking information unavailable,Delivery,Low
+Password reset link not working,Account,Low
+Refund not received for canceled order,Billing,Medium
+Password reset link not working,Account,Medium
+Feature not working properly,Technical,Medium
+Order marked delivered but not received,Delivery,Medium
+Wrong item delivered,Delivery,Low
+Wrong item delivered,Delivery,Low
+Payment failed but amount debited,Billing,High
+Delivery confirmation incorrect,Delivery,Medium
+Search functionality broken,Technical,High
+Website loading very slowly,Technical,High
+System freezing repeatedly,Technical,Medium
+Feature not working properly,Technical,Medium
+Account locked after login attempts,Account,Low
+Server error while accessing dashboard,Technical,High
+Payment failed but amount debited,Billing,Medium
+Incorrect charge on monthly bill,Billing,High
+Order not delivered yet,Delivery,Medium
+App not opening on startup,Technical,Medium
+Database connection error,Technical,High
+Payment deducted twice from my account,Billing,High
+Delivery delayed beyond expected date,Delivery,Medium
+Website loading very slowly,Technical,Medium
